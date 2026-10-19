@@ -1,4 +1,20 @@
-{C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/8bit_flipd_d.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/8bit_flipd_d.vhd}
+{C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/MUX4X1.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/MUX4X1.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MUX4X1
+-- Compiling architecture CKT of MUX4X1
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/fp_div_clock.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/fp_div_clock.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ck_div
+-- Compiling architecture logica of ck_div
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/8bit_flipd_d.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/8bit_flipd_d.vhd}
 Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
 -- Loading package STANDARD
 -- Loading package TEXTIO
@@ -13,5 +29,21 @@ Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
 -- Loading package std_logic_1164
 -- Compiling entity MUX2X1
 -- Compiling architecture CKT of MUX2X1
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/Flip-FlopD.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/Flip-FlopD.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ffd
+-- Compiling architecture logica of ffd
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/main.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ7 - MATRIZ/main.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ATV_4
+-- Compiling architecture CKT of ATV_4
 
 } {} {}}

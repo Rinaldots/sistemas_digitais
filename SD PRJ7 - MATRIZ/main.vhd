@@ -38,6 +38,6 @@ BEGIN
     VER_SIGNAL(1) <= CIMA AND NOT(BAIXO);
 
     CK0 : ck_div PORT MAP(ck, CLOCK);
-    HOR0 : bit8_flip_d PORT MAP(CLOCK, HOZ_SIGNAL, clr, SAIDA_HOR);
-    VET0 : bit8_flip_d PORT MAP(CLOCK, VER_SIGNAL, clr, SAIDA_VERT);
+    HOR0 : bit8_flip_d PORT MAP(ck, HOZ_SIGNAL, clr, SAIDA_HOR);
+    VET0 : bit8_flip_d PORT MAP(ck, VER_SIGNAL, clr, SAIDA_VERT);
 END CKT;

@@ -1,0 +1,3440 @@
+|FILTRO
+ck => ck_div:CK0.ck_in
+clr_r => fir:FIR0.clr_r
+ld_r => fir:FIR0.ld_r
+en_cod => fir:FIR0.en_cod
+ld_out => fir:FIR0.ld_out
+s_cod[0] => fir:FIR0.s_cod[0]
+s_cod[1] => fir:FIR0.s_cod[1]
+y[0] => fir:FIR0.y[0]
+y[1] => fir:FIR0.y[1]
+y[2] => fir:FIR0.y[2]
+y[3] => fir:FIR0.y[3]
+c[0] => fir:FIR0.c[0]
+c[1] => fir:FIR0.c[1]
+c[2] => fir:FIR0.c[2]
+c[3] => fir:FIR0.c[3]
+HEX0[0] <= bcd_7seg:D0.z[0]
+HEX0[1] <= bcd_7seg:D0.z[1]
+HEX0[2] <= bcd_7seg:D0.z[2]
+HEX0[3] <= bcd_7seg:D0.z[3]
+HEX0[4] <= bcd_7seg:D0.z[4]
+HEX0[5] <= bcd_7seg:D0.z[5]
+HEX0[6] <= bcd_7seg:D0.z[6]
+HEX1[0] <= bcd_7seg:D1.z[0]
+HEX1[1] <= bcd_7seg:D1.z[1]
+HEX1[2] <= bcd_7seg:D1.z[2]
+HEX1[3] <= bcd_7seg:D1.z[3]
+HEX1[4] <= bcd_7seg:D1.z[4]
+HEX1[5] <= bcd_7seg:D1.z[5]
+HEX1[6] <= bcd_7seg:D1.z[6]
+HEX2[0] <= bcd_7seg:D2.z[0]
+HEX2[1] <= bcd_7seg:D2.z[1]
+HEX2[2] <= bcd_7seg:D2.z[2]
+HEX2[3] <= bcd_7seg:D2.z[3]
+HEX2[4] <= bcd_7seg:D2.z[4]
+HEX2[5] <= bcd_7seg:D2.z[5]
+HEX2[6] <= bcd_7seg:D2.z[6]
+HEX3[0] <= bcd_7seg:D3.z[0]
+HEX3[1] <= bcd_7seg:D3.z[1]
+HEX3[2] <= bcd_7seg:D3.z[2]
+HEX3[3] <= bcd_7seg:D3.z[3]
+HEX3[4] <= bcd_7seg:D3.z[4]
+HEX3[5] <= bcd_7seg:D3.z[5]
+HEX3[6] <= bcd_7seg:D3.z[6]
+
+
+|FILTRO|ck_div:CK0
+ck_in => ax.CLK
+ck_in => cnt[0].CLK
+ck_in => cnt[1].CLK
+ck_in => cnt[2].CLK
+ck_in => cnt[3].CLK
+ck_in => cnt[4].CLK
+ck_in => cnt[5].CLK
+ck_in => cnt[6].CLK
+ck_in => cnt[7].CLK
+ck_in => cnt[8].CLK
+ck_in => cnt[9].CLK
+ck_in => cnt[10].CLK
+ck_in => cnt[11].CLK
+ck_in => cnt[12].CLK
+ck_in => cnt[13].CLK
+ck_in => cnt[14].CLK
+ck_in => cnt[15].CLK
+ck_in => cnt[16].CLK
+ck_in => cnt[17].CLK
+ck_in => cnt[18].CLK
+ck_in => cnt[19].CLK
+ck_in => cnt[20].CLK
+ck_in => cnt[21].CLK
+ck_in => cnt[22].CLK
+ck_in => cnt[23].CLK
+ck_out <= ax.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0
+ck => parte_baixo:PB.ck
+ck => reg_10_bit:REG.ck
+clr_r => parte_baixo:PB.clr_r
+ld_r => parte_baixo:PB.ld_r
+en_cod => decod_2x4:COD.en
+ld_out => reg_10_bit:REG.ld
+s_cod[0] => decod_2x4:COD.S[0]
+s_cod[1] => decod_2x4:COD.S[1]
+y[0] => parte_baixo:PB.y[0]
+y[1] => parte_baixo:PB.y[1]
+y[2] => parte_baixo:PB.y[2]
+y[3] => parte_baixo:PB.y[3]
+c[0] => parte_baixo:PB.c[0]
+c[1] => parte_baixo:PB.c[1]
+c[2] => parte_baixo:PB.c[2]
+c[3] => parte_baixo:PB.c[3]
+F[0] <= reg_10_bit:REG.q[0]
+F[1] <= reg_10_bit:REG.q[1]
+F[2] <= reg_10_bit:REG.q[2]
+F[3] <= reg_10_bit:REG.q[3]
+F[4] <= reg_10_bit:REG.q[4]
+F[5] <= reg_10_bit:REG.q[5]
+F[6] <= reg_10_bit:REG.q[6]
+F[7] <= reg_10_bit:REG.q[7]
+F[8] <= reg_10_bit:REG.q[8]
+F[9] <= reg_10_bit:REG.q[9]
+
+
+|FILTRO|fir:FIR0|decod_2x4:COD
+S[0] => Z.IN1
+S[0] => Z.IN1
+S[0] => Z.IN1
+S[0] => Z.IN1
+S[1] => Z.IN0
+S[1] => Z.IN0
+en => Z.IN1
+en => Z.IN1
+Z[0] <= Z.DB_MAX_OUTPUT_PORT_TYPE
+Z[1] <= Z.DB_MAX_OUTPUT_PORT_TYPE
+Z[2] <= Z.DB_MAX_OUTPUT_PORT_TYPE
+Z[3] <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB
+ck => bloco_r_c:RC0.ck
+ck => bloco_r_c:RC1.ck
+ck => bloco_r_c:RC2.ck
+clr_r => bloco_r_c:RC0.clr_r
+clr_r => bloco_r_c:RC1.clr_r
+clr_r => bloco_r_c:RC2.clr_r
+ld_r => bloco_r_c:RC0.ld_r
+ld_r => bloco_r_c:RC1.ld_r
+ld_r => bloco_r_c:RC2.ld_r
+ld_c[0] => bloco_r_c:RC0.ld_c
+ld_c[1] => bloco_r_c:RC1.ld_c
+ld_c[2] => bloco_r_c:RC2.ld_c
+y[0] => bloco_r_c:RC0.d_y[0]
+y[1] => bloco_r_c:RC0.d_y[1]
+y[2] => bloco_r_c:RC0.d_y[2]
+y[3] => bloco_r_c:RC0.d_y[3]
+c[0] => bloco_r_c:RC0.d_c[0]
+c[0] => bloco_r_c:RC1.d_c[0]
+c[0] => bloco_r_c:RC2.d_c[0]
+c[1] => bloco_r_c:RC0.d_c[1]
+c[1] => bloco_r_c:RC1.d_c[1]
+c[1] => bloco_r_c:RC2.d_c[1]
+c[2] => bloco_r_c:RC0.d_c[2]
+c[2] => bloco_r_c:RC1.d_c[2]
+c[2] => bloco_r_c:RC2.d_c[2]
+c[3] => bloco_r_c:RC0.d_c[3]
+c[3] => bloco_r_c:RC1.d_c[3]
+c[3] => bloco_r_c:RC2.d_c[3]
+m0[0] <= bloco_r_c:RC0.q_mult[0]
+m0[1] <= bloco_r_c:RC0.q_mult[1]
+m0[2] <= bloco_r_c:RC0.q_mult[2]
+m0[3] <= bloco_r_c:RC0.q_mult[3]
+m0[4] <= bloco_r_c:RC0.q_mult[4]
+m0[5] <= bloco_r_c:RC0.q_mult[5]
+m0[6] <= bloco_r_c:RC0.q_mult[6]
+m0[7] <= bloco_r_c:RC0.q_mult[7]
+m1[0] <= bloco_r_c:RC1.q_mult[0]
+m1[1] <= bloco_r_c:RC1.q_mult[1]
+m1[2] <= bloco_r_c:RC1.q_mult[2]
+m1[3] <= bloco_r_c:RC1.q_mult[3]
+m1[4] <= bloco_r_c:RC1.q_mult[4]
+m1[5] <= bloco_r_c:RC1.q_mult[5]
+m1[6] <= bloco_r_c:RC1.q_mult[6]
+m1[7] <= bloco_r_c:RC1.q_mult[7]
+m2[0] <= bloco_r_c:RC2.q_mult[0]
+m2[1] <= bloco_r_c:RC2.q_mult[1]
+m2[2] <= bloco_r_c:RC2.q_mult[2]
+m2[3] <= bloco_r_c:RC2.q_mult[3]
+m2[4] <= bloco_r_c:RC2.q_mult[4]
+m2[5] <= bloco_r_c:RC2.q_mult[5]
+m2[6] <= bloco_r_c:RC2.q_mult[6]
+m2[7] <= bloco_r_c:RC2.q_mult[7]
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0
+ck => reg_4_bit:RY.ck
+ck => reg_4_bit:RC.ck
+clr_r => reg_4_bit:RY.clr
+ld_r => reg_4_bit:RY.ld
+ld_c => reg_4_bit:RC.ld
+d_y[0] => reg_4_bit:RY.d[0]
+d_y[1] => reg_4_bit:RY.d[1]
+d_y[2] => reg_4_bit:RY.d[2]
+d_y[3] => reg_4_bit:RY.d[3]
+d_c[0] => reg_4_bit:RC.d[0]
+d_c[1] => reg_4_bit:RC.d[1]
+d_c[2] => reg_4_bit:RC.d[2]
+d_c[3] => reg_4_bit:RC.d[3]
+q[0] <= reg_4_bit:RY.q[0]
+q[1] <= reg_4_bit:RY.q[1]
+q[2] <= reg_4_bit:RY.q[2]
+q[3] <= reg_4_bit:RY.q[3]
+q_mult[0] <= mult_4bit:U0.s[0]
+q_mult[1] <= mult_4bit:U0.s[1]
+q_mult[2] <= mult_4bit:U0.s[2]
+q_mult[3] <= mult_4bit:U0.s[3]
+q_mult[4] <= mult_4bit:U0.s[4]
+q_mult[5] <= mult_4bit:U0.s[5]
+q_mult[6] <= mult_4bit:U0.s[6]
+q_mult[7] <= mult_4bit:U0.s[7]
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RY
+ck => ffd:FF0.ck
+ck => ffd:FF1.ck
+ck => ffd:FF2.ck
+ck => ffd:FF3.ck
+clr => ffd:FF0.clr
+clr => ffd:FF1.clr
+clr => ffd:FF2.clr
+clr => ffd:FF3.clr
+ld => MUX2X1:M0.S
+ld => MUX2X1:M1.S
+ld => MUX2X1:M2.S
+ld => MUX2X1:M3.S
+d[0] => MUX2X1:M0.I1
+d[1] => MUX2X1:M1.I1
+d[2] => MUX2X1:M2.I1
+d[3] => MUX2X1:M3.I1
+q[0] <= ffd:FF0.q
+q[1] <= ffd:FF1.q
+q[2] <= ffd:FF2.q
+q[3] <= ffd:FF3.q
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RY|MUX2X1:M0
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RY|MUX2X1:M1
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RY|MUX2X1:M2
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RY|MUX2X1:M3
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RY|ffd:FF0
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RY|ffd:FF1
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RY|ffd:FF2
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RY|ffd:FF3
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RC
+ck => ffd:FF0.ck
+ck => ffd:FF1.ck
+ck => ffd:FF2.ck
+ck => ffd:FF3.ck
+clr => ffd:FF0.clr
+clr => ffd:FF1.clr
+clr => ffd:FF2.clr
+clr => ffd:FF3.clr
+ld => MUX2X1:M0.S
+ld => MUX2X1:M1.S
+ld => MUX2X1:M2.S
+ld => MUX2X1:M3.S
+d[0] => MUX2X1:M0.I1
+d[1] => MUX2X1:M1.I1
+d[2] => MUX2X1:M2.I1
+d[3] => MUX2X1:M3.I1
+q[0] <= ffd:FF0.q
+q[1] <= ffd:FF1.q
+q[2] <= ffd:FF2.q
+q[3] <= ffd:FF3.q
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RC|MUX2X1:M0
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RC|MUX2X1:M1
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RC|MUX2X1:M2
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RC|MUX2X1:M3
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RC|ffd:FF0
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RC|ffd:FF1
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RC|ffd:FF2
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|reg_4_bit:RC|ffd:FF3
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0
+a[0] => and_16bit:A0.a[0]
+a[1] => and_16bit:A0.a[1]
+a[2] => and_16bit:A0.a[2]
+a[3] => and_16bit:A0.a[3]
+b[0] => and_16bit:A0.b[0]
+b[1] => and_16bit:A0.b[1]
+b[2] => and_16bit:A0.b[2]
+b[3] => and_16bit:A0.b[3]
+s[0] <= and_16bit:A0.s0[0]
+s[1] <= adder_4bit:U0.z[0]
+s[2] <= adder_4bit:U1.z[0]
+s[3] <= adder_4bit:U2.z[0]
+s[4] <= adder_4bit:U2.z[1]
+s[5] <= adder_4bit:U2.z[2]
+s[6] <= adder_4bit:U2.z[3]
+s[7] <= adder_4bit:U2.c_out
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|and_16bit:A0
+a[0] => s0.IN0
+a[0] => s0.IN0
+a[0] => s0.IN0
+a[0] => s0.IN0
+a[1] => s1.IN0
+a[1] => s1.IN0
+a[1] => s1.IN0
+a[1] => s1.IN0
+a[2] => s2.IN0
+a[2] => s2.IN0
+a[2] => s2.IN0
+a[2] => s2.IN0
+a[3] => s3.IN0
+a[3] => s3.IN0
+a[3] => s3.IN0
+a[3] => s3.IN0
+b[0] => s0.IN1
+b[0] => s1.IN1
+b[0] => s2.IN1
+b[0] => s3.IN1
+b[1] => s0.IN1
+b[1] => s1.IN1
+b[1] => s2.IN1
+b[1] => s3.IN1
+b[2] => s0.IN1
+b[2] => s1.IN1
+b[2] => s2.IN1
+b[2] => s3.IN1
+b[3] => s0.IN1
+b[3] => s1.IN1
+b[3] => s2.IN1
+b[3] => s3.IN1
+s0[0] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s0[1] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s0[2] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s0[3] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s1[0] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s1[1] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s1[2] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s1[3] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s2[0] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s2[1] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s2[2] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s2[3] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s3[0] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+s3[1] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+s3[2] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+s3[3] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U1
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U1|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U1|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U1|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U1|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U2
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U2|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U2|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U2|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC0|mult_4bit:U0|adder_4bit:U2|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1
+ck => reg_4_bit:RY.ck
+ck => reg_4_bit:RC.ck
+clr_r => reg_4_bit:RY.clr
+ld_r => reg_4_bit:RY.ld
+ld_c => reg_4_bit:RC.ld
+d_y[0] => reg_4_bit:RY.d[0]
+d_y[1] => reg_4_bit:RY.d[1]
+d_y[2] => reg_4_bit:RY.d[2]
+d_y[3] => reg_4_bit:RY.d[3]
+d_c[0] => reg_4_bit:RC.d[0]
+d_c[1] => reg_4_bit:RC.d[1]
+d_c[2] => reg_4_bit:RC.d[2]
+d_c[3] => reg_4_bit:RC.d[3]
+q[0] <= reg_4_bit:RY.q[0]
+q[1] <= reg_4_bit:RY.q[1]
+q[2] <= reg_4_bit:RY.q[2]
+q[3] <= reg_4_bit:RY.q[3]
+q_mult[0] <= mult_4bit:U0.s[0]
+q_mult[1] <= mult_4bit:U0.s[1]
+q_mult[2] <= mult_4bit:U0.s[2]
+q_mult[3] <= mult_4bit:U0.s[3]
+q_mult[4] <= mult_4bit:U0.s[4]
+q_mult[5] <= mult_4bit:U0.s[5]
+q_mult[6] <= mult_4bit:U0.s[6]
+q_mult[7] <= mult_4bit:U0.s[7]
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RY
+ck => ffd:FF0.ck
+ck => ffd:FF1.ck
+ck => ffd:FF2.ck
+ck => ffd:FF3.ck
+clr => ffd:FF0.clr
+clr => ffd:FF1.clr
+clr => ffd:FF2.clr
+clr => ffd:FF3.clr
+ld => MUX2X1:M0.S
+ld => MUX2X1:M1.S
+ld => MUX2X1:M2.S
+ld => MUX2X1:M3.S
+d[0] => MUX2X1:M0.I1
+d[1] => MUX2X1:M1.I1
+d[2] => MUX2X1:M2.I1
+d[3] => MUX2X1:M3.I1
+q[0] <= ffd:FF0.q
+q[1] <= ffd:FF1.q
+q[2] <= ffd:FF2.q
+q[3] <= ffd:FF3.q
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RY|MUX2X1:M0
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RY|MUX2X1:M1
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RY|MUX2X1:M2
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RY|MUX2X1:M3
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RY|ffd:FF0
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RY|ffd:FF1
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RY|ffd:FF2
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RY|ffd:FF3
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RC
+ck => ffd:FF0.ck
+ck => ffd:FF1.ck
+ck => ffd:FF2.ck
+ck => ffd:FF3.ck
+clr => ffd:FF0.clr
+clr => ffd:FF1.clr
+clr => ffd:FF2.clr
+clr => ffd:FF3.clr
+ld => MUX2X1:M0.S
+ld => MUX2X1:M1.S
+ld => MUX2X1:M2.S
+ld => MUX2X1:M3.S
+d[0] => MUX2X1:M0.I1
+d[1] => MUX2X1:M1.I1
+d[2] => MUX2X1:M2.I1
+d[3] => MUX2X1:M3.I1
+q[0] <= ffd:FF0.q
+q[1] <= ffd:FF1.q
+q[2] <= ffd:FF2.q
+q[3] <= ffd:FF3.q
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RC|MUX2X1:M0
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RC|MUX2X1:M1
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RC|MUX2X1:M2
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RC|MUX2X1:M3
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RC|ffd:FF0
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RC|ffd:FF1
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RC|ffd:FF2
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|reg_4_bit:RC|ffd:FF3
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0
+a[0] => and_16bit:A0.a[0]
+a[1] => and_16bit:A0.a[1]
+a[2] => and_16bit:A0.a[2]
+a[3] => and_16bit:A0.a[3]
+b[0] => and_16bit:A0.b[0]
+b[1] => and_16bit:A0.b[1]
+b[2] => and_16bit:A0.b[2]
+b[3] => and_16bit:A0.b[3]
+s[0] <= and_16bit:A0.s0[0]
+s[1] <= adder_4bit:U0.z[0]
+s[2] <= adder_4bit:U1.z[0]
+s[3] <= adder_4bit:U2.z[0]
+s[4] <= adder_4bit:U2.z[1]
+s[5] <= adder_4bit:U2.z[2]
+s[6] <= adder_4bit:U2.z[3]
+s[7] <= adder_4bit:U2.c_out
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|and_16bit:A0
+a[0] => s0.IN0
+a[0] => s0.IN0
+a[0] => s0.IN0
+a[0] => s0.IN0
+a[1] => s1.IN0
+a[1] => s1.IN0
+a[1] => s1.IN0
+a[1] => s1.IN0
+a[2] => s2.IN0
+a[2] => s2.IN0
+a[2] => s2.IN0
+a[2] => s2.IN0
+a[3] => s3.IN0
+a[3] => s3.IN0
+a[3] => s3.IN0
+a[3] => s3.IN0
+b[0] => s0.IN1
+b[0] => s1.IN1
+b[0] => s2.IN1
+b[0] => s3.IN1
+b[1] => s0.IN1
+b[1] => s1.IN1
+b[1] => s2.IN1
+b[1] => s3.IN1
+b[2] => s0.IN1
+b[2] => s1.IN1
+b[2] => s2.IN1
+b[2] => s3.IN1
+b[3] => s0.IN1
+b[3] => s1.IN1
+b[3] => s2.IN1
+b[3] => s3.IN1
+s0[0] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s0[1] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s0[2] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s0[3] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s1[0] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s1[1] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s1[2] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s1[3] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s2[0] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s2[1] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s2[2] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s2[3] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s3[0] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+s3[1] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+s3[2] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+s3[3] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U1
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U1|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U1|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U1|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U1|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U2
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U2|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U2|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U2|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC1|mult_4bit:U0|adder_4bit:U2|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2
+ck => reg_4_bit:RY.ck
+ck => reg_4_bit:RC.ck
+clr_r => reg_4_bit:RY.clr
+ld_r => reg_4_bit:RY.ld
+ld_c => reg_4_bit:RC.ld
+d_y[0] => reg_4_bit:RY.d[0]
+d_y[1] => reg_4_bit:RY.d[1]
+d_y[2] => reg_4_bit:RY.d[2]
+d_y[3] => reg_4_bit:RY.d[3]
+d_c[0] => reg_4_bit:RC.d[0]
+d_c[1] => reg_4_bit:RC.d[1]
+d_c[2] => reg_4_bit:RC.d[2]
+d_c[3] => reg_4_bit:RC.d[3]
+q[0] <= reg_4_bit:RY.q[0]
+q[1] <= reg_4_bit:RY.q[1]
+q[2] <= reg_4_bit:RY.q[2]
+q[3] <= reg_4_bit:RY.q[3]
+q_mult[0] <= mult_4bit:U0.s[0]
+q_mult[1] <= mult_4bit:U0.s[1]
+q_mult[2] <= mult_4bit:U0.s[2]
+q_mult[3] <= mult_4bit:U0.s[3]
+q_mult[4] <= mult_4bit:U0.s[4]
+q_mult[5] <= mult_4bit:U0.s[5]
+q_mult[6] <= mult_4bit:U0.s[6]
+q_mult[7] <= mult_4bit:U0.s[7]
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RY
+ck => ffd:FF0.ck
+ck => ffd:FF1.ck
+ck => ffd:FF2.ck
+ck => ffd:FF3.ck
+clr => ffd:FF0.clr
+clr => ffd:FF1.clr
+clr => ffd:FF2.clr
+clr => ffd:FF3.clr
+ld => MUX2X1:M0.S
+ld => MUX2X1:M1.S
+ld => MUX2X1:M2.S
+ld => MUX2X1:M3.S
+d[0] => MUX2X1:M0.I1
+d[1] => MUX2X1:M1.I1
+d[2] => MUX2X1:M2.I1
+d[3] => MUX2X1:M3.I1
+q[0] <= ffd:FF0.q
+q[1] <= ffd:FF1.q
+q[2] <= ffd:FF2.q
+q[3] <= ffd:FF3.q
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RY|MUX2X1:M0
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RY|MUX2X1:M1
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RY|MUX2X1:M2
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RY|MUX2X1:M3
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RY|ffd:FF0
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RY|ffd:FF1
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RY|ffd:FF2
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RY|ffd:FF3
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RC
+ck => ffd:FF0.ck
+ck => ffd:FF1.ck
+ck => ffd:FF2.ck
+ck => ffd:FF3.ck
+clr => ffd:FF0.clr
+clr => ffd:FF1.clr
+clr => ffd:FF2.clr
+clr => ffd:FF3.clr
+ld => MUX2X1:M0.S
+ld => MUX2X1:M1.S
+ld => MUX2X1:M2.S
+ld => MUX2X1:M3.S
+d[0] => MUX2X1:M0.I1
+d[1] => MUX2X1:M1.I1
+d[2] => MUX2X1:M2.I1
+d[3] => MUX2X1:M3.I1
+q[0] <= ffd:FF0.q
+q[1] <= ffd:FF1.q
+q[2] <= ffd:FF2.q
+q[3] <= ffd:FF3.q
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RC|MUX2X1:M0
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RC|MUX2X1:M1
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RC|MUX2X1:M2
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RC|MUX2X1:M3
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RC|ffd:FF0
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RC|ffd:FF1
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RC|ffd:FF2
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|reg_4_bit:RC|ffd:FF3
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0
+a[0] => and_16bit:A0.a[0]
+a[1] => and_16bit:A0.a[1]
+a[2] => and_16bit:A0.a[2]
+a[3] => and_16bit:A0.a[3]
+b[0] => and_16bit:A0.b[0]
+b[1] => and_16bit:A0.b[1]
+b[2] => and_16bit:A0.b[2]
+b[3] => and_16bit:A0.b[3]
+s[0] <= and_16bit:A0.s0[0]
+s[1] <= adder_4bit:U0.z[0]
+s[2] <= adder_4bit:U1.z[0]
+s[3] <= adder_4bit:U2.z[0]
+s[4] <= adder_4bit:U2.z[1]
+s[5] <= adder_4bit:U2.z[2]
+s[6] <= adder_4bit:U2.z[3]
+s[7] <= adder_4bit:U2.c_out
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|and_16bit:A0
+a[0] => s0.IN0
+a[0] => s0.IN0
+a[0] => s0.IN0
+a[0] => s0.IN0
+a[1] => s1.IN0
+a[1] => s1.IN0
+a[1] => s1.IN0
+a[1] => s1.IN0
+a[2] => s2.IN0
+a[2] => s2.IN0
+a[2] => s2.IN0
+a[2] => s2.IN0
+a[3] => s3.IN0
+a[3] => s3.IN0
+a[3] => s3.IN0
+a[3] => s3.IN0
+b[0] => s0.IN1
+b[0] => s1.IN1
+b[0] => s2.IN1
+b[0] => s3.IN1
+b[1] => s0.IN1
+b[1] => s1.IN1
+b[1] => s2.IN1
+b[1] => s3.IN1
+b[2] => s0.IN1
+b[2] => s1.IN1
+b[2] => s2.IN1
+b[2] => s3.IN1
+b[3] => s0.IN1
+b[3] => s1.IN1
+b[3] => s2.IN1
+b[3] => s3.IN1
+s0[0] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s0[1] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s0[2] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s0[3] <= s0.DB_MAX_OUTPUT_PORT_TYPE
+s1[0] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s1[1] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s1[2] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s1[3] <= s1.DB_MAX_OUTPUT_PORT_TYPE
+s2[0] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s2[1] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s2[2] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s2[3] <= s2.DB_MAX_OUTPUT_PORT_TYPE
+s3[0] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+s3[1] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+s3[2] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+s3[3] <= s3.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U1
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U1|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U1|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U1|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U1|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U2
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U2|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U2|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U2|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|parte_baixo:PB|bloco_r_c:RC2|mult_4bit:U0|adder_4bit:U2|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+a[4] => adder_2bit:U4.a
+a[5] => adder_2bit:U5.a
+a[6] => adder_2bit:U6.a
+a[7] => adder_2bit:U7.a
+a[8] => adder_2bit:U8.a
+a[9] => adder_2bit:U9.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+b[4] => adder_2bit:U4.b
+b[5] => adder_2bit:U5.b
+b[6] => adder_2bit:U6.b
+b[7] => adder_2bit:U7.b
+b[8] => adder_2bit:U8.b
+b[9] => adder_2bit:U9.b
+c_out <= adder_2bit:U9.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+z[4] <= adder_2bit:U4.s
+z[5] <= adder_2bit:U5.s
+z[6] <= adder_2bit:U6.s
+z[7] <= adder_2bit:U7.s
+z[8] <= adder_2bit:U8.s
+z[9] <= adder_2bit:U9.s
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0|adder_2bit:U4
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0|adder_2bit:U5
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0|adder_2bit:U6
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0|adder_2bit:U7
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0|adder_2bit:U8
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD0|adder_2bit:U9
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+a[4] => adder_2bit:U4.a
+a[5] => adder_2bit:U5.a
+a[6] => adder_2bit:U6.a
+a[7] => adder_2bit:U7.a
+a[8] => adder_2bit:U8.a
+a[9] => adder_2bit:U9.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+b[4] => adder_2bit:U4.b
+b[5] => adder_2bit:U5.b
+b[6] => adder_2bit:U6.b
+b[7] => adder_2bit:U7.b
+b[8] => adder_2bit:U8.b
+b[9] => adder_2bit:U9.b
+c_out <= adder_2bit:U9.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+z[4] <= adder_2bit:U4.s
+z[5] <= adder_2bit:U5.s
+z[6] <= adder_2bit:U6.s
+z[7] <= adder_2bit:U7.s
+z[8] <= adder_2bit:U8.s
+z[9] <= adder_2bit:U9.s
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1|adder_2bit:U4
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1|adder_2bit:U5
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1|adder_2bit:U6
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1|adder_2bit:U7
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1|adder_2bit:U8
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|adder_10bit:AD1|adder_2bit:U9
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG
+ck => ffd:FF0.ck
+ck => ffd:FF1.ck
+ck => ffd:FF2.ck
+ck => ffd:FF3.ck
+ck => ffd:FF4.ck
+ck => ffd:FF5.ck
+ck => ffd:FF6.ck
+ck => ffd:FF7.ck
+ck => ffd:FF8.ck
+ck => ffd:FF9.ck
+ld => MUX2X1:M0.S
+ld => MUX2X1:M1.S
+ld => MUX2X1:M2.S
+ld => MUX2X1:M3.S
+ld => MUX2X1:M4.S
+ld => MUX2X1:M5.S
+ld => MUX2X1:M6.S
+ld => MUX2X1:M7.S
+ld => MUX2X1:M8.S
+ld => MUX2X1:M9.S
+d[0] => MUX2X1:M0.I1
+d[1] => MUX2X1:M1.I1
+d[2] => MUX2X1:M2.I1
+d[3] => MUX2X1:M3.I1
+d[4] => MUX2X1:M4.I1
+d[5] => MUX2X1:M5.I1
+d[6] => MUX2X1:M6.I1
+d[7] => MUX2X1:M7.I1
+d[8] => MUX2X1:M8.I1
+d[9] => MUX2X1:M9.I1
+q[0] <= ffd:FF0.q
+q[1] <= ffd:FF1.q
+q[2] <= ffd:FF2.q
+q[3] <= ffd:FF3.q
+q[4] <= ffd:FF4.q
+q[5] <= ffd:FF5.q
+q[6] <= ffd:FF6.q
+q[7] <= ffd:FF7.q
+q[8] <= ffd:FF8.q
+q[9] <= ffd:FF9.q
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|MUX2X1:M0
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|MUX2X1:M1
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|MUX2X1:M2
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|MUX2X1:M3
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|MUX2X1:M4
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|MUX2X1:M5
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|MUX2X1:M6
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|MUX2X1:M7
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|MUX2X1:M8
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|MUX2X1:M9
+I0 => Z.IN0
+I1 => Z.IN0
+S => Z.IN1
+S => Z.IN1
+Z <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|ffd:FF0
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|ffd:FF1
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|ffd:FF2
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|ffd:FF3
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|ffd:FF4
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|ffd:FF5
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|ffd:FF6
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|ffd:FF7
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|ffd:FF8
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|fir:FIR0|reg_10_bit:REG|ffd:FF9
+ck => q~reg0.CLK
+clr => q.IN0
+set => q.IN1
+set => q~reg0.PRESET
+d => q~reg0.DATAIN
+q <= q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0
+bin[0] => unidade[0].DATAIN
+bin[1] => add_3:U9.a[0]
+bin[2] => add_3:U8.a[0]
+bin[3] => add_3:U7.a[0]
+bin[4] => add_3:U6.a[0]
+bin[5] => add_3:U5.a[0]
+bin[6] => add_3:U4.a[0]
+bin[7] => add_3:U3.a[0]
+bin[8] => add_3:U3.a[1]
+bin[9] => add_3:U3.a[2]
+milhar[0] <= add_3:C9.s[3]
+milhar[1] <= <GND>
+milhar[2] <= <GND>
+milhar[3] <= <GND>
+centena[0] <= add_3:D9.s[3]
+centena[1] <= add_3:C9.s[0]
+centena[2] <= add_3:C9.s[1]
+centena[3] <= add_3:C9.s[2]
+dezena[0] <= add_3:U9.s[3]
+dezena[1] <= add_3:D9.s[0]
+dezena[2] <= add_3:D9.s[1]
+dezena[3] <= add_3:D9.s[2]
+unidade[0] <= bin[0].DB_MAX_OUTPUT_PORT_TYPE
+unidade[1] <= add_3:U9.s[0]
+unidade[2] <= add_3:U9.s[1]
+unidade[3] <= add_3:U9.s[2]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U3
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U3|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U3|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U3|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U3|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U3|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U4
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U4|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U4|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U4|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U4|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U4|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U5
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U5|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U5|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U5|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U5|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U5|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U6
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U6|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U6|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U6|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U6|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U6|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D6
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D6|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D6|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D6|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D6|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D6|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U7
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U7|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U7|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U7|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U7|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U7|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D7
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D7|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D7|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D7|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D7|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D7|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U8
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U8|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U8|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U8|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U8|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U8|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D8
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D8|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D8|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D8|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D8|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D8|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U9
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U9|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U9|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U9|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U9|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:U9|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D9
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D9|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D9|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D9|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D9|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:D9|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:C9
+a[0] => MAIOR5.IN0
+a[0] => adder_4bit:U0.a[0]
+a[1] => MAIOR5.IN1
+a[1] => adder_4bit:U0.a[1]
+a[2] => MAIOR5.IN1
+a[2] => adder_4bit:U0.a[2]
+a[3] => TRES[0].IN1
+a[3] => adder_4bit:U0.a[3]
+s[0] <= adder_4bit:U0.z[0]
+s[1] <= adder_4bit:U0.z[1]
+s[2] <= adder_4bit:U0.z[2]
+s[3] <= adder_4bit:U0.z[3]
+
+
+|FILTRO|bin_bcd:BCD0|add_3:C9|adder_4bit:U0
+a[0] => adder_2bit:U0.a
+a[1] => adder_2bit:U1.a
+a[2] => adder_2bit:U2.a
+a[3] => adder_2bit:U3.a
+b[0] => adder_2bit:U0.b
+b[1] => adder_2bit:U1.b
+b[2] => adder_2bit:U2.b
+b[3] => adder_2bit:U3.b
+c_out <= adder_2bit:U3.c_out
+z[0] <= adder_2bit:U0.s
+z[1] <= adder_2bit:U1.s
+z[2] <= adder_2bit:U2.s
+z[3] <= adder_2bit:U3.s
+
+
+|FILTRO|bin_bcd:BCD0|add_3:C9|adder_4bit:U0|adder_2bit:U0
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:C9|adder_4bit:U0|adder_2bit:U1
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:C9|adder_4bit:U0|adder_2bit:U2
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bin_bcd:BCD0|add_3:C9|adder_4bit:U0|adder_2bit:U3
+a => s.IN0
+a => c_out.IN0
+a => c_out.IN0
+b => s.IN1
+b => c_out.IN1
+b => c_out.IN0
+c_in => s.IN1
+c_in => c_out.IN1
+c_in => c_out.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+c_out <= c_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bcd_7seg:D0
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN1
+s[0] => z.IN1
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN0
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+z[0] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[1] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[2] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[3] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[4] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[5] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[6] <= z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bcd_7seg:D1
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN1
+s[0] => z.IN1
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN0
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+z[0] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[1] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[2] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[3] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[4] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[5] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[6] <= z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bcd_7seg:D2
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN1
+s[0] => z.IN1
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN0
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+z[0] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[1] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[2] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[3] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[4] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[5] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[6] <= z.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|FILTRO|bcd_7seg:D3
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN1
+s[0] => z.IN1
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN0
+s[0] => z.IN0
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[1] => z.IN1
+s[1] => z.IN0
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[2] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+s[3] => z.IN1
+z[0] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[1] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[2] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[3] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[4] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[5] <= z.DB_MAX_OUTPUT_PORT_TYPE
+z[6] <= z.DB_MAX_OUTPUT_PORT_TYPE
+
+

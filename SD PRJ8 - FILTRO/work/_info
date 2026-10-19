@@ -1,0 +1,705 @@
+m255
+K3
+13
+cModel Technology
+dC:\Users\rinaldo\Documents\relatorio_sd\sistemas_digitais\SD PRJ7 - MATRIZ
+Eadd_3
+Z0 w1792375221
+Z1 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z2 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z3 dC:\Users\rinaldo\Documents\relatorio_sd\sistemas_digitais\SD PRJ8 - FILTRO
+Z4 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/add_3.vhd
+Z5 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/add_3.vhd
+l0
+L4
+VmD_V@W0V:^h?JWo;InGXV2
+Z6 OV;C;10.1d;51
+32
+Z7 !s108 1792375560.271000
+Z8 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/add_3.vhd|
+Z9 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/add_3.vhd|
+Z10 o-work work -2002 -explicit -O0
+Z11 tExplicit 1
+!s100 MJR@Ez]B?ZmUN]SH]T39h1
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 5 add_3 0 22 mD_V@W0V:^h?JWo;InGXV2
+l23
+L11
+VXT1_5@OHQSzVQn>8BjI570
+R6
+32
+R7
+R8
+R9
+R10
+R11
+!s100 f1AoY4m_agmOBG=ZJNDQA3
+!i10b 1
+Eadder_10bit
+Z12 w1792375220
+R1
+R2
+R3
+Z13 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_10bit.vhd
+Z14 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_10bit.vhd
+l0
+L4
+VA<ZE?`GQ39HUB[CUm:FXi0
+R6
+32
+Z15 !s108 1792375560.456000
+Z16 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_10bit.vhd|
+Z17 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_10bit.vhd|
+R10
+R11
+!s100 0nPDUWzhin6OkP@2C`Hhe3
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 11 adder_10bit 0 22 A<ZE?`GQ39HUB[CUm:FXi0
+l22
+L12
+Vm[<o5U=U__S`MgRh;]o481
+R6
+32
+R15
+R16
+R17
+R10
+R11
+!s100 2d>NoW`H7f3k@XfXLcbZ41
+!i10b 1
+Eadder_2bit
+Z18 w1792375150
+R1
+R2
+R3
+Z19 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_2bit.vhd
+Z20 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_2bit.vhd
+l0
+L4
+V`jPnE9mJ6VcXFVZo30oLV2
+R6
+32
+Z21 !s108 1792375560.332000
+Z22 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_2bit.vhd|
+Z23 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_2bit.vhd|
+R10
+R11
+!s100 :28H^h;PBXf8WE6M=mak_3
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 10 adder_2bit 0 22 `jPnE9mJ6VcXFVZo30oLV2
+l12
+L11
+V2dmK4AmO;IC8g80=k]2`K1
+R6
+32
+R21
+R22
+R23
+R10
+R11
+!s100 >dD8`XZGGC8QV_c>;izg33
+!i10b 1
+Eadder_4bit
+R18
+R1
+R2
+R3
+Z24 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_4bit.vhd
+Z25 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_4bit.vhd
+l0
+L4
+VmQM<PD94SoQKOEM;jMOcY2
+R6
+32
+Z26 !s108 1792375560.406000
+Z27 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_4bit.vhd|
+Z28 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_4bit.vhd|
+R10
+R11
+!s100 =ISQIab5V36`Ba5j[9TJ@0
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 10 adder_4bit 0 22 mQM<PD94SoQKOEM;jMOcY2
+l22
+L12
+V5`^`NCY6l?X?CZZK<:LJG2
+R6
+32
+R26
+R27
+R28
+R10
+R11
+!s100 lcVi<;h4JgaGPgI=[0JaL3
+!i10b 1
+Eadder_8bit
+Z29 w1791933884
+R1
+R2
+R3
+R13
+R14
+l0
+L4
+VOb^BD;Wl1SQmg2=;EBWEN1
+R6
+32
+Z30 !s108 1791933888.222000
+R16
+R17
+R10
+R11
+!s100 M4@<^l7Y>V3CZ5]]9<[ak1
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 10 adder_8bit 0 22 Ob^BD;Wl1SQmg2=;EBWEN1
+l23
+L13
+VGg7W0hoQ3UNFD<i[26kdG1
+R6
+32
+R30
+R16
+R17
+R10
+R11
+!s100 DQM`P:_V;Yh487?aNPU2G3
+!i10b 1
+Eand_16bit
+R12
+R1
+R2
+R3
+Z31 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/and.vhd
+Z32 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/and.vhd
+l0
+L4
+Vd=h`H_nPX@3gmcjEhIh[^0
+R6
+32
+Z33 !s108 1792375560.506000
+Z34 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/and.vhd|
+Z35 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/and.vhd|
+R10
+R11
+!s100 4OXoNV=h>TOJRdoS?Z;IE3
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 9 and_16bit 0 22 d=h`H_nPX@3gmcjEhIh[^0
+l12
+L11
+V>^D@DGlm8mF3F[KcP4PKi3
+R6
+32
+R33
+R34
+R35
+R10
+R11
+!s100 Y_MX@N;gAMi?K0QC=_1Ed3
+!i10b 1
+Ebcd_7seg
+Z36 w1792375354
+R1
+R2
+R3
+Z37 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bcd_7seg.vhd
+Z38 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bcd_7seg.vhd
+l0
+L4
+V61k^R8O4F`Dd;n?O[nQTz1
+R6
+32
+Z39 !s108 1792375560.572000
+Z40 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bcd_7seg.vhd|
+Z41 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bcd_7seg.vhd|
+R10
+R11
+!s100 e]m99nZfVN1jjX4aDCA703
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 8 bcd_7seg 0 22 61k^R8O4F`Dd;n?O[nQTz1
+l12
+L11
+V_3XjEgWN<1YWdWCQa>cEU1
+R6
+32
+R39
+R40
+R41
+R10
+R11
+!s100 5lmY[8EYZGm3ZOV3hnS[72
+!i10b 1
+Ebin_bcd
+R36
+R1
+R2
+R3
+Z42 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bin_bcd.vhd
+Z43 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bin_bcd.vhd
+l0
+L4
+Vz3zO8QfiTYPFeCBEdXBnQ3
+R6
+32
+Z44 !s108 1792375560.631000
+Z45 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bin_bcd.vhd|
+Z46 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bin_bcd.vhd|
+R10
+R11
+!s100 J`b@SzE3hY8o^GXaPmnDn1
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 7 bin_bcd 0 22 z3zO8QfiTYPFeCBEdXBnQ3
+l25
+L11
+V?W8SN4?QlkXd1IhY77XU10
+R6
+32
+R44
+R45
+R46
+R10
+R11
+!s100 E:d^mzS7c^H;d>Lfio58m0
+!i10b 1
+Ebloco_r_c
+Z47 w1792375221
+R1
+R2
+R3
+Z48 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bloco_r_c.vhd
+Z49 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bloco_r_c.vhd
+l0
+L4
+VA]5V86j9<8azaPOfOm0_82
+R6
+32
+Z50 !s108 1792375560.681000
+Z51 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bloco_r_c.vhd|
+Z52 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bloco_r_c.vhd|
+R10
+R11
+!s100 jka=Tak0aP5F8olX`XE@E3
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 9 bloco_r_c 0 22 A]5V86j9<8azaPOfOm0_82
+l31
+L13
+VdIPBSmYi?D^VcEij;lWJ_3
+R6
+32
+R50
+R51
+R52
+R10
+R11
+!s100 ]o`cNVA9nNLhH^5eV6]a=3
+!i10b 1
+Eck_div
+R18
+R1
+R2
+R3
+Z53 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fp_div_clock.vhd
+Z54 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fp_div_clock.vhd
+l0
+L29
+VM<9R7i[ka2GQ[`SLjXAnJ3
+R6
+32
+Z55 !s108 1792375560.931000
+Z56 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fp_div_clock.vhd|
+Z57 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fp_div_clock.vhd|
+R10
+R11
+!s100 lKKg<?Lk3n?NRB563B?TL1
+!i10b 1
+Alogica
+R1
+R2
+DEx4 work 6 ck_div 0 22 M<9R7i[ka2GQ[`SLjXAnJ3
+l38
+L35
+V8g^GB0idz>U[QBA@:^H=[0
+R6
+32
+R55
+R56
+R57
+R10
+R11
+!s100 W[L6d0NZMFh1^Qmc2a4JP2
+!i10b 1
+Edecod_2x4
+R47
+R1
+R2
+R3
+Z58 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/decod_2x4.vhd
+Z59 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/decod_2x4.vhd
+l0
+L4
+V>IoJ;FcG3^OmD;g0U4edc2
+R6
+32
+Z60 !s108 1792375560.756000
+Z61 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/decod_2x4.vhd|
+Z62 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/decod_2x4.vhd|
+R10
+R11
+!s100 A7[ahVHX45aS<D8OPOS2`2
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 9 decod_2x4 0 22 >IoJ;FcG3^OmD;g0U4edc2
+l13
+L12
+VZ5GZObDTaX:=[_@0H@RNZ3
+R6
+32
+R60
+R61
+R62
+R10
+R11
+!s100 Q]^f6=QlgikBCSb_KbA5:0
+!i10b 1
+Effd
+R18
+R1
+R2
+R3
+Z63 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/Flip-FlopD.vhd
+Z64 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/Flip-FlopD.vhd
+l0
+L4
+VWem829oN^IRk;aiTPkO9=1
+R6
+32
+Z65 !s108 1792375560.856000
+Z66 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/Flip-FlopD.vhd|
+Z67 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/Flip-FlopD.vhd|
+R10
+R11
+!s100 I>C2[i:Mc?X:TLK?FOk343
+!i10b 1
+Alogica
+R1
+R2
+DEx4 work 3 ffd 0 22 Wem829oN^IRk;aiTPkO9=1
+l12
+L10
+VidiKP`=THJ7THhYaSZ]Y70
+R6
+32
+R65
+R66
+R67
+R10
+R11
+!s100 O1GhZekzzB[XaGk9?]S@A0
+!i10b 1
+Efiltro
+R47
+R1
+R2
+R3
+Z68 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/main.vhd
+Z69 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/main.vhd
+l0
+L4
+V]RYaV1loM5z9JJbLlOB2L0
+R6
+32
+Z70 !s108 1792375561.006000
+Z71 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/main.vhd|
+Z72 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/main.vhd|
+R10
+R11
+!s100 21?FMWlTkARD9CEJGCX7b2
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 6 filtro 0 22 ]RYaV1loM5z9JJbLlOB2L0
+l48
+L14
+V4GL;6nJklKkXHUQz3aK^<2
+R6
+32
+R70
+R71
+R72
+R10
+R11
+!s100 F_T24lUiH]jnHf@C0`8KS0
+!i10b 1
+Efir
+R47
+R1
+R2
+R3
+Z73 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fir.vhd
+Z74 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fir.vhd
+l0
+L4
+VicS7Q6kB<K;BVRREn:6CZ0
+R6
+32
+Z75 !s108 1792375560.806000
+Z76 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fir.vhd|
+Z77 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fir.vhd|
+R10
+R11
+!s100 ahY4GlDY=fo0ZdI8LozRd0
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 3 fir 0 22 icS7Q6kB<K;BVRREn:6CZ0
+l52
+L13
+VITkah@DbO4?0nXR<3B^<d0
+R6
+32
+R75
+R76
+R77
+R10
+R11
+!s100 cXO@YT9zf762LRIm:6YDo2
+!i10b 1
+Emult_4bit
+R47
+R1
+R2
+R3
+Z78 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mult_4bit.vhd
+Z79 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mult_4bit.vhd
+l0
+L4
+V_h3LWS6kdQ683=iM48UT22
+R6
+32
+Z80 !s108 1792375561.056000
+Z81 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mult_4bit.vhd|
+Z82 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mult_4bit.vhd|
+R10
+R11
+!s100 Yc03B[m]G<VkO>EhJCk?o3
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 9 mult_4bit 0 22 _h3LWS6kdQ683=iM48UT22
+l30
+L11
+VzOK[<JRfPX7_H8I1`geKa0
+R6
+32
+R80
+R81
+R82
+R10
+R11
+!s100 ?cYbd4;<zkgINNlR]Th=E1
+!i10b 1
+Emult_8bit
+Z83 w1788314842
+R1
+R2
+R3
+Z84 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/VHDL_CORINGAS/mult_8bit.vhd
+Z85 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/VHDL_CORINGAS/mult_8bit.vhd
+l0
+L4
+VQeeIkN=OZbF]FWdaQz83`0
+R6
+32
+Z86 !s108 1791933772.221000
+Z87 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/VHDL_CORINGAS/mult_8bit.vhd|
+Z88 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/VHDL_CORINGAS/mult_8bit.vhd|
+R10
+R11
+!s100 69ZF@4SZRUSd_ze1V[[>R3
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 9 mult_8bit 0 22 QeeIkN=OZbF]FWdaQz83`0
+l26
+L10
+VLciabYlC0I[dO2ZdFYFHa1
+R6
+32
+R86
+R87
+R88
+R10
+R11
+!s100 bC0TMC]PS^aE_o81MbR@41
+!i10b 1
+Emux2x1
+R18
+R1
+R2
+R3
+Z89 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mux2x1.vhd
+Z90 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mux2x1.vhd
+l0
+L4
+VW_WcL^O2bSOBimX6AFJ410
+R6
+32
+Z91 !s108 1792375561.122000
+Z92 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mux2x1.vhd|
+Z93 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mux2x1.vhd|
+R10
+R11
+!s100 o9DidB^UgR:SQ6G=Rnj:U2
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 6 mux2x1 0 22 W_WcL^O2bSOBimX6AFJ410
+l12
+L11
+V[54Dn9o7k@gXN;b?T_WH:2
+R6
+32
+R91
+R92
+R93
+R10
+R11
+!s100 HI^KYX3?<]YjT_Oag8mkJ1
+!i10b 1
+Eparte_baixo
+R47
+R1
+R2
+R3
+Z94 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/parte_baixo.vhd
+Z95 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/parte_baixo.vhd
+l0
+L4
+VD;kdLMkkXTNhL69LH4N3I3
+R6
+32
+Z96 !s108 1792375561.181000
+Z97 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/parte_baixo.vhd|
+Z98 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/parte_baixo.vhd|
+R10
+R11
+!s100 g`z05_>e78z6NXTZbbO`I0
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 11 parte_baixo 0 22 D;kdLMkkXTNhL69LH4N3I3
+l25
+L13
+VREG8UI3k`W[CN:U454SK02
+R6
+32
+R96
+R97
+R98
+R10
+R11
+!s100 ?cXD:AB?B9D90`T[?zQhc2
+!i10b 1
+Ereg_10_bit
+R47
+R1
+R2
+R3
+Z99 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_10bit.vhd
+Z100 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_10bit.vhd
+l0
+L4
+V61H:9eVMjaS[?kBNl1_VI1
+!s100 D6coYQFmb=XXojUCBi3[Y2
+R6
+32
+!i10b 1
+Z101 !s108 1792375561.332000
+Z102 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_10bit.vhd|
+Z103 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_10bit.vhd|
+R10
+R11
+Ackt
+R1
+R2
+DEx4 work 10 reg_10_bit 0 22 61H:9eVMjaS[?kBNl1_VI1
+l29
+L12
+VV]j6f[SKTB6MON6ZJeW>G3
+!s100 :]Fc;T7n[H6U^eMT4MT6_0
+R6
+32
+!i10b 1
+R101
+R102
+R103
+R10
+R11
+Ereg_4_bit
+R47
+R1
+R2
+R3
+Z104 8C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_4bit.vhd
+Z105 FC:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_4bit.vhd
+l0
+L4
+VI1gcNXJ][3HGCgnM=<RYN1
+R6
+32
+Z106 !s108 1792375561.256000
+Z107 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_4bit.vhd|
+Z108 !s107 C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_4bit.vhd|
+R10
+R11
+!s100 X`gF@9Rgz^7bnd_1:`5ZA2
+!i10b 1
+Ackt
+R1
+R2
+DEx4 work 9 reg_4_bit 0 22 I1gcNXJ][3HGCgnM=<RYN1
+l29
+L12
+VP04^TlB@ZA9ab57WBT^O:1
+R6
+32
+R106
+R107
+R108
+R10
+R11
+!s100 l9eM[oRIe6H1BU?ghfQUd2
+!i10b 1

@@ -1,0 +1,145 @@
+{C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bin_bcd.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bin_bcd.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity bin_bcd
+-- Compiling architecture CKT of bin_bcd
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fir.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fir.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity fir
+-- Compiling architecture CKT of fir
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bloco_r_c.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bloco_r_c.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity bloco_r_c
+-- Compiling architecture CKT of bloco_r_c
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mux2x1.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mux2x1.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MUX2X1
+-- Compiling architecture CKT of MUX2X1
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/Flip-FlopD.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/Flip-FlopD.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ffd
+-- Compiling architecture logica of ffd
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bcd_7seg.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/bcd_7seg.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity bcd_7seg
+-- Compiling architecture CKT of bcd_7seg
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_4bit.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_4bit.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity reg_4_bit
+-- Compiling architecture CKT of reg_4_bit
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_2bit.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_2bit.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity adder_2bit
+-- Compiling architecture CKT of adder_2bit
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_4bit.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_4bit.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity adder_4bit
+-- Compiling architecture CKT of adder_4bit
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/add_3.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/add_3.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity add_3
+-- Compiling architecture CKT of add_3
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/and.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/and.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity and_16bit
+-- Compiling architecture CKT of and_16bit
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fp_div_clock.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/fp_div_clock.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ck_div
+-- Compiling architecture logica of ck_div
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mult_4bit.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/mult_4bit.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mult_4bit
+-- Compiling architecture CKT of mult_4bit
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/decod_2x4.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/decod_2x4.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity decod_2x4
+-- Compiling architecture CKT of decod_2x4
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_10bit.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/registrador_10bit.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity reg_10_bit
+-- Compiling architecture CKT of reg_10_bit
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/main.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/main.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FILTRO
+-- Compiling architecture CKT of FILTRO
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/parte_baixo.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/parte_baixo.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity parte_baixo
+-- Compiling architecture CKT of parte_baixo
+
+} {} {}} {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_10bit.vhd} {1 {vcom -work work -2002 -explicit {C:/Users/rinaldo/Documents/relatorio_sd/sistemas_digitais/SD PRJ8 - FILTRO/adder_10bit.vhd}
+Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity adder_10bit
+-- Compiling architecture CKT of adder_10bit
+
+} {} {}}

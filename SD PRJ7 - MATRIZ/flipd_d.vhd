@@ -26,15 +26,17 @@ ARCHITECTURE CKT OF flipd_d IS
         );
     END COMPONENT;
 
-    -- clr ativo em nivel baixo
-    SIGNAL n_set, n_rst : STD_LOGIC;
+    -- clr ativo em nivel baixo e sincrono: forca a selecao 11 (carrega ENTRADA)
+    SIGNAL S_INT : STD_LOGIC_VECTOR(1 DOWNTO 0);
     SIGNAL SAIDA, REALIMENTACA : STD_LOGIC;
 BEGIN
     Z <= REALIMENTACA;
-    U0 : MUX4X1 PORT MAP(REALIMENTACA, DIREITA, ESQUERDA, ENTRADA, S, SAIDA);
 
-    n_set <= clr OR NOT ENTRADA;
-    n_rst <= clr OR ENTRADA;
+    S_INT(0) <= S(0) OR NOT clr;
+    S_INT(1) <= S(1) OR NOT clr;
 
-    FF0 : ffd PORT MAP(ck, n_rst, n_set, SAIDA, REALIMENTACA);
+    U0 : MUX4X1 PORT MAP(REALIMENTACA, DIREITA, ESQUERDA, ENTRADA, S_INT, SAIDA);
+
+    -- set e clr assincronos do flip-flop desativados
+    FF0 : ffd PORT MAP(ck, '1', '1', SAIDA, REALIMENTACA);
 END CKT;
