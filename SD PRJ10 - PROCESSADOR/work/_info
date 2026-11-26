@@ -1,0 +1,1102 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/18.1
+Eadder_2bit
+Z0 w1795693127
+Z1 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z2 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+Z3 dC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR
+Z4 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/adder_2bit.vhd
+Z5 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/adder_2bit.vhd
+l0
+L4
+V8jdEh0a4cFK86R9miR7nX0
+!s100 5=?[;4eTJTog^FNeo11dm2
+Z6 OV;C;10.5b;63
+32
+Z7 !s110 1795693536
+!i10b 1
+Z8 !s108 1795693536.000000
+Z9 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/adder_2bit.vhd|
+Z10 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/adder_2bit.vhd|
+!i113 1
+Z11 o-work work -2002 -explicit
+Z12 tExplicit 1 CvgOpt 0
+Ackt
+R1
+R2
+DEx4 work 10 adder_2bit 0 22 8jdEh0a4cFK86R9miR7nX0
+l12
+L11
+VJ1:GmbV_d=DE>CPIlONSg0
+!s100 9SN9_6GVK2DWZEhzU=`6J2
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eadder_8bit
+Z13 w1795693165
+R1
+R2
+R3
+Z14 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/adder_8bit.vhd
+Z15 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/adder_8bit.vhd
+l0
+L4
+V1BHPPjS7IA[IVh65]7F]R2
+!s100 L283glh9H1JGVIF5JVN0i3
+R6
+32
+R7
+!i10b 1
+R8
+Z16 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/adder_8bit.vhd|
+Z17 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/adder_8bit.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 10 adder_8bit 0 22 1BHPPjS7IA[IVh65]7F]R2
+l22
+L12
+V9@@PY3^n0=9Pn^YanHZ>E1
+!s100 bjNf279^TS<^a[L51`fPV3
+R6
+32
+R7
+!i10b 1
+R8
+R16
+R17
+!i113 1
+R11
+R12
+Ebanco_16x8
+Z18 w1795693180
+R1
+R2
+R3
+Z19 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/banco_16x8.vhd
+Z20 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/banco_16x8.vhd
+l0
+L4
+VemQW<b0SE3E`XILIcY?D[1
+!s100 GHIJ00ok4oZ;:ilmC77GG3
+R6
+32
+R7
+!i10b 1
+R8
+Z21 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/banco_16x8.vhd|
+Z22 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/banco_16x8.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 10 banco_16x8 0 22 emQW<b0SE3E`XILIcY?D[1
+l45
+L15
+V@V0ok6nz8@EAh[63QdENk0
+!s100 7aCcHPMc:LZ?R_[^_Kb@M2
+R6
+32
+R7
+!i10b 1
+R8
+R21
+R22
+!i113 1
+R11
+R12
+Ebin_bcd
+Z23 w1795693166
+R1
+R2
+R3
+Z24 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bin_bcd.vhd
+Z25 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bin_bcd.vhd
+l0
+L4
+VWVjm^WG:@R5E@Ol_odiV?2
+!s100 BEhQ?X]kQLmnoU`cn7M2d2
+R6
+32
+Z26 !s110 1795693537
+!i10b 1
+Z27 !s108 1795693537.000000
+Z28 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bin_bcd.vhd|
+Z29 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bin_bcd.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 7 bin_bcd 0 22 WVjm^WG:@R5E@Ol_odiV?2
+l22
+L11
+VjBzB@UgZmOK`f_3YJan3c0
+!s100 b4UeXlJo93[QaQj@6?<O43
+R6
+32
+R26
+!i10b 1
+R27
+R28
+R29
+!i113 1
+R11
+R12
+Ebloco_controle
+Z30 w1795693262
+R1
+R2
+R3
+Z31 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bloco_controle.vhd
+Z32 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bloco_controle.vhd
+l0
+L4
+VGkKkm7bgJi:QW9_<D4]nl3
+!s100 _4dLC7>5L7f4KZ2a:=>O<0
+R6
+32
+R26
+!i10b 1
+R27
+Z33 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bloco_controle.vhd|
+Z34 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bloco_controle.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 14 bloco_controle 0 22 GkKkm7bgJi:QW9_<D4]nl3
+l49
+L14
+VL[YCEzD1>lbk4iT8GKQ;T0
+!s100 n[@dkD3YICnDGd<3J79Tc0
+R6
+32
+R26
+!i10b 1
+R27
+R33
+R34
+!i113 1
+R11
+R12
+Ebloco_dados
+R30
+R1
+R2
+R3
+Z35 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bloco_dados.vhd
+Z36 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bloco_dados.vhd
+l0
+L4
+V3:9b8mE=KR^56VddFNii=1
+!s100 XIjLW3X9zl=MdR3eUM9OX3
+R6
+32
+R26
+!i10b 1
+R27
+Z37 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bloco_dados.vhd|
+Z38 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/bloco_dados.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 11 bloco_dados 0 22 3:9b8mE=KR^56VddFNii=1
+l44
+L14
+Vg68d;?C8RM6iQXKRmK1G50
+!s100 _fmezN;mFLc]CO>B3:MHj0
+R6
+32
+R26
+!i10b 1
+R27
+R37
+R38
+!i113 1
+R11
+R12
+Eck_div
+R0
+R1
+R2
+R3
+Z39 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/fp_div_clock.vhd
+Z40 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/fp_div_clock.vhd
+l0
+L29
+VFBgnc2Q4@c7Eaa2^OD=d83
+!s100 AXiEYH2]UJ^N^_<l7gSCf2
+R6
+32
+R26
+!i10b 1
+R27
+Z41 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/fp_div_clock.vhd|
+Z42 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/fp_div_clock.vhd|
+!i113 1
+R11
+R12
+Alogica
+R1
+R2
+DEx4 work 6 ck_div 0 22 FBgnc2Q4@c7Eaa2^OD=d83
+l38
+L35
+VCOSEYJML0>QmKSP5QhQWG2
+!s100 nhH[@N7zk]FLV8Z=AcX>33
+R6
+32
+R26
+!i10b 1
+R27
+R41
+R42
+!i113 1
+R11
+R12
+Econtador_8bit
+R23
+R1
+R2
+R3
+Z43 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/contador_8bit.vhd
+Z44 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/contador_8bit.vhd
+l0
+L4
+V?UL^YZF1Sm279Rd]5K3iE2
+!s100 :A[^TKQXfh^0jH604b50@2
+R6
+32
+R26
+!i10b 1
+R27
+Z45 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/contador_8bit.vhd|
+Z46 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/contador_8bit.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 13 contador_8bit 0 22 ?UL^YZF1Sm279Rd]5K3iE2
+l31
+L11
+V`LHzS=BjJ;HYG<aC^H3Wd2
+!s100 Lo8;]CiF1zS>l:c:TkFjH1
+R6
+32
+R26
+!i10b 1
+R27
+R45
+R46
+!i113 1
+R11
+R12
+Econtrolador
+R30
+R1
+R2
+R3
+Z47 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/controlador.vhd
+Z48 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/controlador.vhd
+l0
+L4
+VC8I`QmneQiP?nZDLk13Qf1
+!s100 CjWZIn]mSQOO1]z]CF>ol0
+R6
+32
+R26
+!i10b 1
+R27
+Z49 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/controlador.vhd|
+Z50 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/controlador.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 11 controlador 0 22 C8I`QmneQiP?nZDLk13Qf1
+l24
+L12
+V4dh2ji]G?Y?B;AOkkiASf3
+!s100 ga>j=OgMhEEmN;C86fFMm1
+R6
+32
+R26
+!i10b 1
+R27
+R49
+R50
+!i113 1
+R11
+R12
+Ecpu_uso_geral
+Z51 w1795693263
+R1
+R2
+R3
+Z52 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/main.vhd
+Z53 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/main.vhd
+l0
+L4
+V8hBN1acneaPThPEiA7_481
+!s100 :m`>?i7hhlhP4nNk113>32
+R6
+32
+R26
+!i10b 1
+R27
+Z54 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/main.vhd|
+Z55 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/main.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 13 cpu_uso_geral 0 22 8hBN1acneaPThPEiA7_481
+l51
+L15
+VYTglm1SU[j=bGT01Qa^4m2
+!s100 h<aTOXkH>jIo=Z:ca4<`m3
+R6
+32
+R26
+!i10b 1
+R27
+R54
+R55
+!i113 1
+R11
+R12
+Edecod_2x4
+R0
+R1
+R2
+R3
+Z56 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/decod_2x4.vhd
+Z57 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/decod_2x4.vhd
+l0
+L4
+Voc66`R@U>M=U?i7KOfnZI3
+!s100 `Km5LfMi9BM^NO91ZI3731
+R6
+32
+R26
+!i10b 1
+R27
+Z58 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/decod_2x4.vhd|
+Z59 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/decod_2x4.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 9 decod_2x4 0 22 oc66`R@U>M=U?i7KOfnZI3
+l13
+L12
+VlcRH4>G5E?M19Td_O1kA[1
+!s100 Jz>9Zc]lYcjnYP4<?WLjJ2
+R6
+32
+R26
+!i10b 1
+R27
+R58
+R59
+!i113 1
+R11
+R12
+Edecod_4x16
+R0
+R1
+R2
+R3
+Z60 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/decod_4x16.vhd
+Z61 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/decod_4x16.vhd
+l0
+L4
+V7zV8Aa^<l0RMhf[GUkaNc3
+!s100 X@QCA5MJK=f?A[QzE3[5b0
+R6
+32
+R26
+!i10b 1
+R27
+Z62 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/decod_4x16.vhd|
+Z63 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/decod_4x16.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 10 decod_4x16 0 22 7zV8Aa^<l0RMhf[GUkaNc3
+l23
+L12
+V5bOmBiA;U@FBH2_716B]<3
+!s100 `JJb9EbZiMHz?Bo[miQeR2
+R6
+32
+R26
+!i10b 1
+R27
+R62
+R63
+!i113 1
+R11
+R12
+Effd
+R0
+R1
+R2
+R3
+Z64 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/Flip-FlopD.vhd
+Z65 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/Flip-FlopD.vhd
+l0
+L4
+VaSLY4_GzA293U<A_ASE?o3
+!s100 kQDg0adB7lGI0PZ2IdZNk1
+R6
+32
+R26
+!i10b 1
+R27
+Z66 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/Flip-FlopD.vhd|
+Z67 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/Flip-FlopD.vhd|
+!i113 1
+R11
+R12
+Alogica
+R1
+R2
+DEx4 work 3 ffd 0 22 aSLY4_GzA293U<A_ASE?o3
+l12
+L10
+V^8_cRQgoP3GD;Oi^f>D<C0
+!s100 gUgdnc9COF@bU3AkA`]m^2
+R6
+32
+R26
+!i10b 1
+R27
+R66
+R67
+!i113 1
+R11
+R12
+Ehex_7seg
+R0
+R1
+R2
+R3
+Z68 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/hex_7seg.vhd
+Z69 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/hex_7seg.vhd
+l0
+L4
+VNlYa?<;;Om_kg6o[zkAGn2
+!s100 SNAXm<fb:4h9l81CXi42j2
+R6
+32
+R26
+!i10b 1
+R27
+Z70 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/hex_7seg.vhd|
+Z71 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/hex_7seg.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 8 hex_7seg 0 22 NlYa?<;;Om_kg6o[zkAGn2
+l13
+L12
+VjIbe;UEmND`[omJkoJ50J3
+!s100 3OM;S<I`lzKc=Ug^IH@1Y0
+R6
+32
+R26
+!i10b 1
+R27
+R70
+R71
+!i113 1
+R11
+R12
+Ememoria_dados
+Z72 w1795693197
+R1
+R2
+R3
+Z73 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/memoria_dados.vhd
+Z74 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/memoria_dados.vhd
+l0
+L4
+V2CP1C22>QKWhdbC@JEI`91
+!s100 k3QldUUl3_GV2I^I39ZO91
+R6
+32
+Z75 !s110 1795693538
+!i10b 1
+R27
+Z76 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/memoria_dados.vhd|
+Z77 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/memoria_dados.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 13 memoria_dados 0 22 2CP1C22>QKWhdbC@JEI`91
+l49
+L13
+VO`9Y5N;J02]l<Sg4T?iQ?1
+!s100 2M[PmCT1>MD0=IN@i97bh0
+R6
+32
+R75
+!i10b 1
+R27
+R76
+R77
+!i113 1
+R11
+R12
+Ememoria_instrucao
+Z78 w1795693215
+R1
+R2
+R3
+Z79 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/memoria_instrucao.vhd
+Z80 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/memoria_instrucao.vhd
+l0
+L4
+VAL_:OT7<oKKUL^fLe3dNW0
+!s100 [PNK8F7;@0=^HzU6V7C8P3
+R6
+32
+R75
+!i10b 1
+Z81 !s108 1795693538.000000
+Z82 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/memoria_instrucao.vhd|
+Z83 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/memoria_instrucao.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 17 memoria_instrucao 0 22 AL_:OT7<oKKUL^fLe3dNW0
+l26
+L11
+VdT9m69l<<P:g]KX^]B;nZ3
+!s100 JCUFT?eY3IB3dLjiQK^FC0
+R6
+32
+R75
+!i10b 1
+R81
+R82
+R83
+!i113 1
+R11
+R12
+Emux16x1
+R0
+R1
+R2
+R3
+Z84 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux16x1.vhd
+Z85 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux16x1.vhd
+l0
+L4
+VI^Y`a2cV3kIRUhoIZa^K>3
+!s100 PX;bCld8Q<_1@WRdllMd62
+R6
+32
+R75
+!i10b 1
+R81
+Z86 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux16x1.vhd|
+Z87 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux16x1.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 7 mux16x1 0 22 I^Y`a2cV3kIRUhoIZa^K>3
+l30
+L12
+VTQ8j`i=S98G6:]XHEh>FP1
+!s100 >_Qb0ob>hWTV<l9Rc5jCd3
+R6
+32
+R75
+!i10b 1
+R81
+R86
+R87
+!i113 1
+R11
+R12
+Emux16x8
+R0
+R1
+R2
+R3
+Z88 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux16x8.vhd
+Z89 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux16x8.vhd
+l0
+L4
+V>MooNVM]`eGQ03OBg<NBI3
+!s100 >O;Z9al:EaN`e22n[0UH:1
+R6
+32
+R75
+!i10b 1
+R81
+Z90 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux16x8.vhd|
+Z91 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux16x8.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 7 mux16x8 0 22 >MooNVM]`eGQ03OBg<NBI3
+l23
+L13
+V>MaFo<g1kG2UB]>]7^:l91
+!s100 98fD96E`kcoMC?]n7:>_70
+R6
+32
+R75
+!i10b 1
+R81
+R90
+R91
+!i113 1
+R11
+R12
+Emux2x1
+R0
+R1
+R2
+R3
+Z92 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x1.vhd
+Z93 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x1.vhd
+l0
+L4
+V0>1lLdL:1OW^aAgHSnh^93
+!s100 0@=z=]fkL;VWJeCdZHaYD3
+R6
+32
+R75
+!i10b 1
+R81
+Z94 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x1.vhd|
+Z95 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x1.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 6 mux2x1 0 22 0>1lLdL:1OW^aAgHSnh^93
+l12
+L11
+V@fE11G>9K44VSaVJgdEG`1
+!s100 XBSaE3ioeFn5LS8^U_eW?3
+R6
+32
+R75
+!i10b 1
+R81
+R94
+R95
+!i113 1
+R11
+R12
+Emux2x4
+R0
+R1
+R2
+R3
+Z96 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x4.vhd
+Z97 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x4.vhd
+l0
+L4
+VIk_2_B2[;SNz3zAB2bO=P2
+!s100 52AkAG]1B2_^PUY7A<KgC0
+R6
+32
+R75
+!i10b 1
+R81
+Z98 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x4.vhd|
+Z99 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x4.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 6 mux2x4 0 22 Ik_2_B2[;SNz3zAB2bO=P2
+l21
+L12
+VbLiY4g[5N<I89KnVZc<eT1
+!s100 k;=c>NdY:RT;O_[gR8Ba<3
+R6
+32
+R75
+!i10b 1
+R81
+R98
+R99
+!i113 1
+R11
+R12
+Emux2x8
+R23
+R1
+R2
+R3
+Z100 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x8.vhd
+Z101 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x8.vhd
+l0
+L4
+VUeIa>jLH]7gDTIIdUH]b_2
+!s100 kA0mb_?6^R3oQzY5zn6m83
+R6
+32
+R75
+!i10b 1
+R81
+Z102 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x8.vhd|
+Z103 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux2x8.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 6 mux2x8 0 22 UeIa>jLH]7gDTIIdUH]b_2
+l21
+L12
+VD6X_9zCZPfgc30;WQMYzJ0
+!s100 kUA^56EQk46`e^2cADi8j3
+R6
+32
+R75
+!i10b 1
+R81
+R102
+R103
+!i113 1
+R11
+R12
+Emux4x1
+R0
+R1
+R2
+R3
+Z104 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux4x1.vhd
+Z105 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux4x1.vhd
+l0
+L4
+VJf=4;26fMQ72bbYE91iFz2
+!s100 >D4kWm2Sj4<JmKT6ZbdUL3
+R6
+32
+R75
+!i10b 1
+R81
+Z106 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux4x1.vhd|
+Z107 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux4x1.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 6 mux4x1 0 22 Jf=4;26fMQ72bbYE91iFz2
+l22
+L12
+V:9JzfOUM<RHiPo7F]TH_U1
+!s100 ^kmo1O7UBEohnSh^5LdBI0
+R6
+32
+R75
+!i10b 1
+R81
+R106
+R107
+!i113 1
+R11
+R12
+Emux8x1
+R0
+R1
+R2
+R3
+Z108 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux8x1.vhd
+Z109 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux8x1.vhd
+l0
+L4
+Vffk>G@NMUdD;`1n0BC;6V2
+!s100 k]VE0:o=Mi`DID?J:Z8;X2
+R6
+32
+R75
+!i10b 1
+R81
+Z110 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux8x1.vhd|
+Z111 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/mux8x1.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 6 mux8x1 0 22 ffk>G@NMUdD;`1n0BC;6V2
+l31
+L12
+VH]F]Dc7dYaikTXmb;<:dY2
+!s100 W;57?P8HSc:W=Bh8>AkN63
+R6
+32
+R75
+!i10b 1
+R81
+R110
+R111
+!i113 1
+R11
+R12
+Eprocessador
+R51
+R1
+R2
+R3
+Z112 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/processador.vhd
+Z113 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/processador.vhd
+l0
+L4
+VEjW2I44OGmmXn2Cm?Q1Wm1
+!s100 [b[:S`5z6Q?ZH1=hUDNmM3
+R6
+32
+R75
+!i10b 1
+R81
+Z114 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/processador.vhd|
+Z115 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/processador.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 11 processador 0 22 EjW2I44OGmmXn2Cm?Q1Wm1
+l56
+L13
+VaIh<RN8lWILWm:c1`?RMM2
+!s100 3Fl>:hYcn3bCWF3D8dW8T0
+R6
+32
+R75
+!i10b 1
+R81
+R114
+R115
+!i113 1
+R11
+R12
+Ereg_16_bit
+R23
+R1
+R2
+R3
+Z116 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_16bit.vhd
+Z117 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_16bit.vhd
+l0
+L4
+V5]ZCafdf;>T8Tb^2zAaIk3
+!s100 5HFY2^>NTY`L;?lcF0E=22
+R6
+32
+Z118 !s110 1795693539
+!i10b 1
+Z119 !s108 1795693539.000000
+Z120 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_16bit.vhd|
+Z121 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_16bit.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 10 reg_16_bit 0 22 5]ZCafdf;>T8Tb^2zAaIk3
+l22
+L12
+VlNan3Tm_S5Y_C<6NUakZQ1
+!s100 ?19c2T9ZGm6KgRcbjme380
+R6
+32
+R118
+!i10b 1
+R119
+R120
+R121
+!i113 1
+R11
+R12
+Ereg_8_bit
+R0
+R1
+R2
+R3
+Z122 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_8bit.vhd
+Z123 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_8bit.vhd
+l0
+L4
+VYB:EAfD8z@>ea2QkZP1P32
+!s100 X7oTK6STz4AcRZN60@mWa2
+R6
+32
+R75
+!i10b 1
+R81
+Z124 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_8bit.vhd|
+Z125 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_8bit.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 9 reg_8_bit 0 22 YB:EAfD8z@>ea2QkZP1P32
+l29
+L12
+VNUV[RK5I9Ac@KiS`5=^db2
+!s100 <_eL[BNongOaS^_OmlhP@2
+R6
+32
+R75
+!i10b 1
+R81
+R124
+R125
+!i113 1
+R11
+R12
+Ereg_8_bit_ini
+R23
+R1
+R2
+R3
+Z126 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_8bit_ini.vhd
+Z127 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_8bit_ini.vhd
+l0
+L4
+VH4NHgPdj3O44PK?i17lHa3
+!s100 o7>6aRAz:j3mz9I5n0@am3
+R6
+32
+R118
+!i10b 1
+R81
+Z128 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_8bit_ini.vhd|
+Z129 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/registrador_8bit_ini.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 13 reg_8_bit_ini 0 22 H4NHgPdj3O44PK?i17lHa3
+l29
+L12
+V]g4@@Y20S7h=`9>O10]gH3
+!s100 ?MjF^Dnf[bn69zjZmQA9L1
+R6
+32
+R118
+!i10b 1
+R81
+R128
+R129
+!i113 1
+R11
+R12
+Esoma3
+R23
+R1
+R2
+R3
+Z130 8C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/soma3.vhd
+Z131 FC:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/soma3.vhd
+l0
+L4
+VbhRj0PDkL87Ke>HGRkfjT3
+!s100 72C5NHSFme_=[lhAQ_zi:1
+R6
+32
+R7
+!i10b 1
+R8
+Z132 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/soma3.vhd|
+Z133 !s107 C:/Users/rinaldo/Documents/sistemas_digitais/SD PRJ10 - PROCESSADOR/soma3.vhd|
+!i113 1
+R11
+R12
+Ackt
+R1
+R2
+DEx4 work 5 soma3 0 22 bhRj0PDkL87Ke>HGRkfjT3
+l12
+L11
+V52LQ9SGCEL8TL<ZZB1TBJ0
+!s100 Om1ULT4Ei0FP?@;SGU;bD1
+R6
+32
+R7
+!i10b 1
+R8
+R132
+R133
+!i113 1
+R11
+R12

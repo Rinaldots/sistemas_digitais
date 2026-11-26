@@ -1,0 +1,16 @@
+Fitter Status : Successful - Thu Nov 26 08:57:56 2026
+Quartus II 64-Bit Version : 13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+Revision Name : processador
+Top-level Entity Name : CPU_USO_GERAL
+Family : Cyclone II
+Device : EP2C35F672C6
+Timing Models : Final
+Total logic elements : 316 / 33,216 ( < 1 % )
+    Total combinational functions : 316 / 33,216 ( < 1 % )
+    Dedicated logic registers : 139 / 33,216 ( < 1 % )
+Total registers : 139
+Total pins : 83 / 475 ( 17 % )
+Total virtual pins : 0
+Total memory bits : 0 / 483,840 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 70 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
